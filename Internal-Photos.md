@@ -1,5 +1,6 @@
 Internal pictures 
 
+Need to remove heatsinks for more details.
 
 ![IMG_6074](https://github.com/user-attachments/assets/cfedc719-9b0b-4148-bc5b-d0783d75a4a3)
 ![IMG_6075](https://github.com/user-attachments/assets/7cae3694-ede2-4010-a33a-7aa802cf46df)
